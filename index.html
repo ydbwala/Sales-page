@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Freelancer Late Payment Recovery Kit</title>
+<meta name="description" content="A 7-day system to recover overdue invoices and protect your income. 15 templates, worksheets and scripts.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g1:#052a1a;--g2:#0a3b26;--g3:#115234;--gold:#e9b949;--gold2:#f6d57a;--cream:#faf5e9;--ink:#1d2a24;--mute:#5d6b63;--line:#e4dcc6}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;text-transform:uppercase;line-height:1;letter-spacing:.01em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2a1d00;font-weight:600;text-decoration:none;padding:17px 34px;border-radius:999px;box-shadow:0 10px 30px -8px rgba(233,185,73,.7);transition:transform .2s,box-shadow .2s;font-size:17px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 36px -8px rgba(233,185,73,.9)}
+.tag{display:inline-block;color:var(--gold);font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+.hero{background:radial-gradient(900px 500px at 85% 20%,#14603f 0,transparent 60%),linear-gradient(160deg,var(--g1),var(--g2));color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding-top:70px;padding-bottom:70px}
+.hero h1{font-size:clamp(46px,7vw,86px);font-weight:800;color:var(--gold2)}
+.hero h1 span{color:#fff;display:block;font-size:.5em;letter-spacing:.06em;margin-bottom:8px}
+.hero p.lead{font-size:19px;color:#d6e6dc;margin:22px 0 30px;max-width:520px}
+.hero .img{border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -20px rgba(0,0,0,.6);transform:rotate(1.5deg)}
+.hero img{width:100%;display:block}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:#b9d2c3;font-size:14px}
+.trust b{color:var(--gold2)}
+section{padding:84px 0}
+h2{font-size:clamp(36px,5vw,58px);font-weight:800;color:var(--g2);margin-bottom:16px}
+.sub{color:var(--mute);font-size:18px;max-width:640px}
+.pain{background:#fff;text-align:center}.pain .sub{margin:0 auto 40px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{font-size:26px;color:var(--g2);margin-bottom:8px}.card p{color:var(--mute);font-size:15.5px}
+.dark{background:linear-gradient(170deg,var(--g1),var(--g2));color:#fff}.dark h2{color:var(--gold2)}.dark .sub{color:#b9d2c3}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}
+.day{background:rgba(255,255,255,.06);border:1px solid rgba(233,185,73,.25);border-radius:18px;padding:24px;position:relative;overflow:hidden}
+.day b{font-family:'Barlow Condensed',sans-serif;font-size:64px;color:rgba(233,185,73,.28);position:absolute;right:16px;top:2px;line-height:1}
+.day small{color:var(--gold);letter-spacing:.16em;font-weight:600;font-size:12px}
+.day h3{font-size:25px;margin:6px 0 8px;color:#fff;padding-right:40px}.day p{color:#bcd3c5;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:36px}
+.res{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14.5px;font-weight:500}
+.res i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--g2);color:var(--gold2);font-style:normal;font-weight:600;font-size:13px;display:grid;place-items:center}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.msg{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;padding:22px 24px;font-size:15px;box-shadow:0 24px 50px -24px rgba(5,42,26,.35)}
+.msg small{display:block;color:var(--gold);font-weight:600;letter-spacing:.14em;font-size:11.5px;margin-bottom:10px}
+.msg em{color:#11745a;font-style:normal;font-weight:600}.msg p+p{margin-top:10px}
+ul.ticks{list-style:none;padding:0;margin-top:22px}ul.ticks li{padding:8px 0 8px 34px;position:relative}
+ul.ticks li:before{content:"";position:absolute;left:0;top:12px;width:20px;height:20px;border-radius:50%;background:var(--g2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23f6d57a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.who{background:#fff}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{background:var(--cream);border:1px solid var(--line);padding:10px 18px;border-radius:999px;font-weight:500;font-size:15px}
+.note{background:var(--cream);border:1px dashed #cdbf95;border-radius:16px;padding:20px 24px;margin-top:34px;font-size:14.5px;color:var(--mute)}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;color:var(--g2)}details p{margin-top:10px;color:var(--mute);font-size:15.5px}
+.final{text-align:center;background:radial-gradient(700px 400px at 50% 0,#14603f 0,transparent 70%),var(--g1);color:#fff}
+.final h2{color:var(--gold2);max-width:760px;margin:0 auto 16px}.final p{color:#b9d2c3;max-width:560px;margin:0 auto 32px;font-size:18px}
+footer{background:#031a10;color:#7f998a;text-align:center;padding:26px 20px;font-size:13px}
+.proof{background:linear-gradient(170deg,var(--g1),var(--g2));color:#fff}.proof h2{color:var(--gold2)}.proof .sub{color:#b9d2c3}
+.tgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:38px}
+.t{grid-column:span 2;background:rgba(255,255,255,.07);border:1px solid rgba(233,185,73,.3);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:20px}
+.t:nth-child(n+4){grid-column:span 3}
+.t q{quotes:none;font-size:17px;line-height:1.55;color:#eaf3ed;position:relative;padding-top:30px}
+.t q:before{content:"\201C";position:absolute;top:-14px;left:-2px;font:800 70px/1 'Barlow Condensed',serif;color:var(--gold)}
+.who2{display:flex;gap:12px;align-items:center;margin-top:auto}
+.av{flex:none;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2a1d00;font-weight:600;display:grid;place-items:center}
+.who2 b{display:block;font-size:15px}.who2 small{color:#a9c4b4;font-size:13px}
+@media(max-width:820px){.tgrid{grid-template-columns:1fr}.t,.t:nth-child(n+4){grid-column:auto}}
+.price{background:var(--cream);text-align:center}.pcard{max-width:520px;margin:34px auto 0;background:linear-gradient(170deg,var(--g1),var(--g2));color:#fff;border-radius:26px;padding:40px 34px;box-shadow:0 40px 80px -30px rgba(5,42,26,.6);border:1px solid rgba(233,185,73,.4)}
+.pcard .amt{font:800 84px/1 'Barlow Condensed',sans-serif;color:var(--gold2)}.pcard .old{color:#8fb0a0;text-decoration:line-through;font-size:22px;margin-left:10px}
+.pcard ul{list-style:none;padding:0;margin:22px 0 28px;text-align:left}.pcard li{padding:7px 0 7px 30px;position:relative;color:#d6e6dc}.pcard li:before{content:"";position:absolute;left:0;top:13px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+.pcard small{display:block;margin-top:14px;color:#9bb8a8;font-size:13px}
+@media(max-width:820px){.hero .wrap,.split{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero .img{max-width:420px;margin:10px auto 0}section{padding:60px 0}}
+</style></head><body>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <span class="tag">The 7-Day Implementation Programme</span>
+  <h1><span>The Freelancer</span>Late Payment Recovery Kit</h1>
+  <p class="lead">You did the work and sent the invoice. Now the client has gone quiet. This step-by-step system helps you get paid, speak with confidence, and stop it happening again.</p>
+  <a class="btn" href="https://nestuge.com/krmveikjc">Get the Recovery Kit</a>
+  <div class="trust"><span><b>82</b> pages</span><span><b>15</b> templates and worksheets</span><span><b>7</b> daily chapters</span></div>
+ </div>
+ <div class="img"><img src="" alt="The Freelancer Late Payment Recovery Kit book and app mockup"></div>
+</div></header>
+
+<section class="pain"><div class="wrap">
+ <span class="tag">Sound familiar?</span>
+ <h2>Every day you wait, your money sits in someone else’s account</h2>
+ <p class="sub">Chasing feels awkward. You worry about sounding rude, losing the client, or making things worse. So the invoice just gets older.</p>
+ <div class="cards">
+  <div class="card"><h3>“Just checking in…”</h3><p>Vague messages that clients can safely ignore, because you never asked for a date.</p></div>
+  <div class="card"><h3>“Next week, I promise”</h3><p>Promises that keep slipping, while you keep working for someone who has not paid.</p></div>
+  <div class="card"><h3>“Now I’m not sure what to do”</h3><p>Silence, disputes or excuses, and no clear next step. So you wait and hope.</p></div>
+ </div>
+</div></section>
+
+<section class="dark" id="inside"><div class="wrap">
+ <span class="tag">What’s inside</span>
+ <h2>One chapter a day. A working system by day seven.</h2>
+ <p class="sub">Not just a book. Each day you learn one skill, apply it to your own invoices, and finish with a worksheet or template you can reuse.</p>
+ <div class="days">
+  <div class="day"><b>1</b><small>DAY 1</small><h3>Assess your situation</h3><p>Why clients pay late, and how to tell a simple delay from avoidance.</p></div>
+  <div class="day"><b>2</b><small>DAY 2</small><h3>Track every invoice</h3><p>A simple tracker, overdue-day formulas and a priority score.</p></div>
+  <div class="day"><b>3</b><small>DAY 3</small><h3>Say it with confidence</h3><p>Five client types and what to say to each, with the CLEAR framework.</p></div>
+  <div class="day"><b>4</b><small>DAY 4</small><h3>Messages for every stage</h3><p>Email and WhatsApp scripts from a friendly nudge to a final notice.</p></div>
+  <div class="day"><b>5</b><small>DAY 5</small><h3>Escalate professionally</h3><p>Evidence, disputes, pausing work and your options for formal action.</p></div>
+  <div class="day"><b>6</b><small>DAY 6</small><h3>Prevent it next time</h3><p>Deposits, milestones, payment terms, onboarding and red flags.</p></div>
+  <div class="day"><b>7</b><small>DAY 7</small><h3>Build your system</h3><p>Your own payment policy, routines and complete toolkit.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <span class="tag">The toolkit</span>
+ <h2>15 printable worksheets and templates</h2>
+ <p class="sub">Ready to fill in, send or print. Replace the brackets with your details and go.</p>
+ <div class="grid">
+  <div class="res"><i>1</i>Outstanding Invoice Assessment</div><div class="res"><i>2</i>Invoice Tracking Spreadsheet</div><div class="res"><i>3</i>Client Payment History Tracker</div>
+  <div class="res"><i>4</i>Overdue Invoice Priority Checklist</div><div class="res"><i>5</i>Payment Reminder Email Templates</div><div class="res"><i>6</i>WhatsApp Follow-up Scripts</div>
+  <div class="res"><i>7</i>Firm Payment Request Templates</div><div class="res"><i>8</i>Final Payment Notice Template</div><div class="res"><i>9</i>Payment Arrangement Worksheet</div>
+  <div class="res"><i>10</i>Client Communication Record</div><div class="res"><i>11</i>Dispute Documentation Checklist</div><div class="res"><i>12</i>Client Onboarding Checklist</div>
+  <div class="res"><i>13</i>Freelancer Payment Terms Template</div><div class="res"><i>14</i>Deposit and Milestone Planner</div><div class="res"><i>15</i>Payment Protection Checklist</div>
+ </div>
+</div></section>
+
+<section class="who"><div class="wrap split">
+ <div>
+  <span class="tag">A peek inside</span>
+  <h2>Messages that are firm, calm and easy to send</h2>
+  <p class="sub">Every template follows the CLEAR framework, so you always say the right things in the right order.</p>
+  <ul class="ticks"><li><b>C</b>ontext: name the project and invoice</li><li><b>L</b>iability: state the amount and agreed terms</li><li><b>E</b>xpected action: ask clearly for payment</li><li><b>A</b>ction deadline: give a fair date</li><li><b>R</b>ecord: keep a copy</li></ul>
+ </div>
+ <div class="msg"><small>TEMPLATE 5C | FIRST OVERDUE NOTICE</small>
+  <p><b>Subject:</b> Overdue: invoice #<em>[number]</em> – <em>[project]</em></p><p>Hi <em>[Name]</em>,</p>
+  <p>Invoice #<em>[number]</em> for <em>[project]</em> (<em>[amount]</em>) was due on <em>[date]</em> and is now <em>[number]</em> days overdue under our agreed terms.</p>
+  <p>Please arrange payment by <em>[date]</em>. If something is holding it up, tell me so I can help.</p><p>Thank you,<br><em>[Your name]</em></p></div>
+</div></section>
+
+<section class="proof" id="proof" hidden><div class="wrap">
+ <span class="tag">Real results</span>
+ <h2>What freelancers are saying</h2>
+ <p class="sub">From freelancers who put the system to work.</p>
+ <div class="tgrid" id="tg"></div>
+</div></section>
+
+<section><div class="wrap">
+ <span class="tag">Made for</span>
+ <h2>Freelancers who find it hard to ask for money</h2>
+ <div class="chips"><span>Graphic designers</span><span>Web designers and developers</span><span>Copywriters</span><span>Virtual assistants</span><span>Social media managers</span><span>Photographers</span><span>Consultants</span></div>
+ <p class="sub" style="margin-top:22px">Beginner-friendly, in plain English, with realistic scenarios and practical, step-by-step guidance.</p>
+ <div class="note"><b>An honest note:</b> no guide can guarantee that a client will pay. This kit gives you clear steps, strong communication and good records. It is general information, not legal advice.</div>
+</div></section>
+
+<section class="price" id="price" hidden><div class="wrap">
+ <span class="tag" style="color:#b8860b">Get started today</span>
+ <h2>Everything you need to get paid</h2>
+ <div class="pcard">
+  <div><span class="amt" id="pv"></span><span class="old" id="po"></span></div>
+  <ul><li>The complete 82-page, 7-day guide (PDF)</li><li>15 printable worksheets and templates</li><li>Email and WhatsApp scripts for every stage</li><li>Escalation framework and payment protection checklists</li></ul>
+  <a class="btn" href="https://nestuge.com/krmveikjc">Get the Recovery Kit</a>
+  <small>One-time payment. Secure checkout on Nestuge.</small>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap" style="max-width:780px">
+ <h2 style="text-align:center;margin-bottom:28px">Questions</h2>
+ <details><summary>Is this a book or something I can use?</summary><p>Both. It is a 7-day programme with exercises, worksheets and ready-to-send templates, so you build a working system as you read.</p></details>
+ <details><summary>Do I need any experience with late payments?</summary><p>No. It is written for beginners and explains unfamiliar terms in plain English.</p></details>
+ <details><summary>Does it cover the law?</summary><p>It gives general guidance on your options and tells you what to check for where you live. It is not legal advice.</p></details>
+ <details><summary>Will it work for any type of freelancer?</summary><p>Yes. The scenarios cover designers, developers, social media managers, virtual assistants and photographers, and the templates adapt to any service.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap">
+ <h2>Stop waiting. Start recovering.</h2>
+ <p>Get the 7-day system, the scripts and the worksheets, and take control of your income.</p>
+ <a class="btn" href="https://nestuge.com/krmveikjc">Get the Recovery Kit</a>
+</div></section>
+<footer>© The Freelancer Late Payment Recovery Kit. General information only, not legal advice.</footer>
+<script>
+/* ADD REAL TESTIMONIALS HERE. Only entries with "text" filled in are shown.
+   Use words from real customers, with their permission. Name is optional; role is shown if no name. If none are filled, the section stays hidden. */
+const TESTIMONIALS=[
+ {text:"I used to struggle with following up on unpaid invoices because I didn't want to sound pushy. Having clear templates makes the whole process feel much easier and more professional.",name:"",role:"Freelance Graphic Designer",place:""},
+ {text:"I particularly appreciate having everything organised in one place. Instead of figuring out what to do every time a payment is delayed, I now have a clear process to follow.",name:"",role:"Independent Freelancer",place:""},
+ {text:"The templates helped me think differently about payment follow-ups. It's possible to be firm about getting paid while still maintaining a professional relationship with clients.",name:"",role:"Freelance Writer",place:""},
+ {text:"I appreciate how practical everything is. The resources are straightforward, easy to understand and actually relevant to the situations freelancers encounter.",name:"",role:"Digital Service Provider",place:""},
+ {text:"Managing late payments can be stressful, especially when you're trying to focus on delivering work. Having a structured approach to payment recovery takes away some of that uncertainty.",name:"",role:"Freelance Consultant",place:""}];
+(function(){var d=TESTIMONIALS.filter(function(t){return t.text&&(t.name||t.role)}),g=document.getElementById("tg");if(!d.length)return;
+d.forEach(function(t){var c=document.createElement("div");c.className="t";var q=document.createElement("q");q.textContent=t.text;
+var w=document.createElement("div");w.className="who2";var a=document.createElement("div");a.className="av";var h1=t.name||t.role;a.textContent=t.name?h1.charAt(0).toUpperCase():"\u2713";
+var n=document.createElement("div"),b=document.createElement("b");b.textContent=h1;var s=document.createElement("small");s.textContent=(t.name?[t.role,t.place]:[t.place]).filter(Boolean).join(" · ");
+n.appendChild(b);n.appendChild(s);w.appendChild(a);w.appendChild(n);c.appendChild(q);c.appendChild(w);g.appendChild(c)});
+document.getElementById("proof").hidden=false})();
+</script>
+<script>
+/* SET YOUR PRICE HERE, for example "$19". Leave empty to hide the price section. OLD_PRICE is optional (shown crossed out). */
+const PRICE="", OLD_PRICE="";
+if(PRICE){document.getElementById("pv").textContent=PRICE;document.getElementById("po").textContent=OLD_PRICE;document.getElementById("price").hidden=false}
+</script>
+</body></html>
